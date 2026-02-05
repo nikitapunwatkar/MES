@@ -1,0 +1,12 @@
+ORG 0000H
+
+CLR A
+
+MOV A, #05H
+ORL A, #1EH
+
+MOV B, #05H
+ORL B, #51H
+ORL B, #68H
+
+END
